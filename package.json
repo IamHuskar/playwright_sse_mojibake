@@ -1,0 +1,19 @@
+{
+  "name": "playwright-sse-utf8-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "tsx server.ts",
+    "client": "tsx client.ts",
+    "repro": "tsx repro.ts"
+  },
+  "dependencies": {
+    "playwright": "1.54.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
