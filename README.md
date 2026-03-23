@@ -1,6 +1,6 @@
 ## Version
 
-Playwright 1.54.0
+Playwright 1.58.0
 
 ## Repro
 
